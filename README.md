@@ -2,6 +2,11 @@
 
 A Flutter task management application powered by **Firebase Authentication** and **Cloud Firestore** for real-time personal task tracking.
 
+## Download APK
+
+- **Direct Download**: [Download TaskFlow.apk](https://github.com/khushboothakur/smart-task-manager/raw/main/releases/TaskFlow.apk)
+- **Repository File**: [`releases/TaskFlow.apk`](./releases/TaskFlow.apk)
+
 ## Features
 
 - **Firebase Authentication**: Sign up and log in with email and password, with automatic auth state routing (`AuthScreen` ↔ `NavigationScreen`).
@@ -35,6 +40,8 @@ lib/
 │   └── navigation_screen.dart
 └── widgets/
     └── task_card.dart
+releases/
+└── TaskFlow.apk
 ```
 
 ## Getting Started
